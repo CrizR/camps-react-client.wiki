@@ -9,7 +9,7 @@ For authentication and user management we are using Auth0 and so the actual mana
 ### Criteria
 Current search allows you to search for campgrounds by two fields. 
 - Search Term
-- Park Code
+- National Park Name
 
 Upon executing this search a request is sent out to nps.gov/api and the results are retrieved.
 
