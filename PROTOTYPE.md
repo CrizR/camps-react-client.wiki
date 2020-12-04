@@ -8,12 +8,15 @@ For authentication and user management we are using Auth0 and so the actual mana
 
 ### Criteria
 Current search allows you to search for campgrounds by two fields. 
-- Name of Campground
+- Search Term
 - Park Code
 
 Upon executing this search a request is sent out to nps.gov/api and the results are retrieved.
 
 Afterwhich a user can additionally search through the results.
+
+We couldn't find an API that would allow us to query more specific components of a campsite:
+This is the API we are using: https://www.nps.gov/subjects/developer/api-documentation.htm#/campgrounds
 
 ### Results
 
